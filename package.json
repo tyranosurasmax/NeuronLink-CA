@@ -313,7 +313,7 @@
 		"@types/vscode": "^1.95.0",
 		"@vscode/codicons": "^0.0.36",
 		"all": "^0.0.0",
-		"axios": "^1.7.4",
+		"axios": "^1.13.5",
 		"cheerio": "^1.0.0",
 		"chokidar": "^4.0.1",
 		"clone-deep": "^4.0.1",
